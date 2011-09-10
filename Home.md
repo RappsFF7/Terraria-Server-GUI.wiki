@@ -1,1 +1,0 @@
-Welcome to the Terraria-Server-GUI wiki!
