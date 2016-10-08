@@ -1,6 +1,11 @@
 Terraria-Server-GUI is a graphical user interface to the [Terraria](http://wiki.terrariaonline.com/Terraria_Wiki) video game dedicated server. It doubles as a command line interpreter when running the server so you do not lose any functionality the server may have. The application is coded in [C#](http://en.wikipedia.org/wiki/C_Sharp_%28programming_language%29) under the [.NET Framework](http://en.wikipedia.org/wiki/.NET_Framework) 4 (which is the same language official Terraria dedicated server is written in).
 
 ### Screenshots
+![TSG-Alpha-1.5-StartCommand](http://i828.photobucket.com/albums/zz207/RappsFF7/TerrariaServerGUI/TSG_15_CommandLineStartup.png) 
+<br>TSG tabs with steam, expert mode, and other options now available
+
+![TSG-Alpha-1.4-SteamOptions](http://i828.photobucket.com/albums/zz207/RappsFF7/TerrariaServerGUI/TSG_14_SteamOptions.png) ![TSG-Alpha-1.4-ExpertMode](http://i828.photobucket.com/albums/zz207/RappsFF7/TerrariaServerGUI/TSG_14_ExpertMode.png)  <br>TSG tabs with steam, expert mode, and other options now available (UI didn't change, but Windows 10 displays differently)
+
 ![TSG-Alpha-1.2-Main-Running](http://i828.photobucket.com/albums/zz207/RappsFF7/TSG_12_main_running.png)  
 TSG main tab while running the server  
   
