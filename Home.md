@@ -12,14 +12,14 @@ This isn't provided natively in TSG (yet?), but can be easily done using a free 
 
 ![TSG-Alpha-1.4-ExpertMode](http://i828.photobucket.com/albums/zz207/RappsFF7/TerrariaServerGUI/TSG_14_ExpertMode.png)  <br>TSG creation tabs with expert mode (UI didn't change, screenshots are now in Windows 10)
 
-![TSG-Alpha-1.2-Main-Running](http://i828.photobucket.com/albums/zz207/RappsFF7/TSG_12_main_running.png)  
+![TSG-Alpha-1.2-Main-Running](http://i828.photobucket.com/albums/zz207/RappsFF7/TerrariaServerGUI/TSG_12_main_running.png)  
 TSG main tab while running the server  
   
-![TSG-Alpha-1.2-Auto-Creation-and-Debug](http://i828.photobucket.com/albums/zz207/RappsFF7/TSG_12_auto-creation_w_debug-open.png)  
+![TSG-Alpha-1.2-Auto-Creation-and-Debug](http://i828.photobucket.com/albums/zz207/RappsFF7/TerrariaServerGUI/TSG_12_auto-creation_w_debug-open.png)  
 TSG auto creation tab with the debug menu open (debug added in alpha 1.2)
   
-![TSG-Alpha-1.2-Backup](http://i828.photobucket.com/albums/zz207/RappsFF7/TSG_12_backup.png)  
+![TSG-Alpha-1.2-Backup](http://i828.photobucket.com/albums/zz207/RappsFF7/TerrariaServerGUI/TSG_12_backup.png)  
 TSG autosave options (added in alpha 1.1)  
   
-![TSG-Alpha-1.2-Logging](http://i828.photobucket.com/albums/zz207/RappsFF7/TSG_12_logging.png)  
+![TSG-Alpha-1.2-Logging](http://i828.photobucket.com/albums/zz207/RappsFF7/TerrariaServerGUI/TSG_12_logging.png)  
 TSG logging option (partially added in alpha 1.2)  
